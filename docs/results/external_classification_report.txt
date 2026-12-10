@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+       covid       0.96      0.96      0.96       250
+    noncovid       0.96      0.96      0.96       245
+
+    accuracy                           0.96       495
+   macro avg       0.96      0.96      0.96       495
+weighted avg       0.96      0.96      0.96       495

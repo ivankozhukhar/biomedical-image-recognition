@@ -1,0 +1,54 @@
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Datasets
+data/
+dataset/
+external_trainin_data/
+external_trainin_data_split/
+
+# Medical images
+uploaded_images/
+verified_training_data/
+
+# Trained models
+saved_models/
+*.keras
+*.h5
+*.pkl
+*.joblib
+
+# Generated outputs
+outputs/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+temp_data/
+
+# Testing cache
+.pytest_cache/
+
+# Archives
+*.zip

@@ -1,0 +1,8 @@
+{
+    "Classical ML": 0.8421052631578947,
+    "Dense NN": 0.6842105388641357,
+    "CNN": 0.8815789222717285,
+    "CNN + Augmentation": 0.8552631735801697,
+    "CNN + Augmentation + BatchNorm": 0.6184210777282715,
+    "CNN + Crop + Aug + BatchNorm": 0.8157894611358643
+}

@@ -1,0 +1,24 @@
+# Machine Learning and Deep Learning
+tensorflow==2.15.0
+numpy==1.26.4
+scikit-learn==1.8.0
+joblib==1.5.3
+
+# Image Processing
+opencv-python==4.9.0.80
+scikit-image==0.26.0
+
+# Data Visualization
+matplotlib==3.10.9
+
+# Graphical User Interface
+PyQt6==6.11.0
+
+# Database
+mysql-connector-python==9.7.0
+
+# Security
+bcrypt==5.0.0
+
+# Environment Configuration
+python-dotenv==1.2.2
