@@ -91,7 +91,7 @@ The EfficientNetB0 experiment was conducted under a different evaluation setup a
 ### 1. Clone the repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/ivankozhukhar/biomedical-image-recognition.git
 cd biomedical-image-recognition
 ```
 
